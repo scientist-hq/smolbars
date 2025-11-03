@@ -19,7 +19,7 @@ GEM
     libv8-node (24.1.0.0-x86_64-linux-musl)
     mini_racer (0.19.0)
       libv8-node (~> 24.1.0.0)
-    rake (13.3.0)
+    rake (13.3.1)
     rspec (3.13.1)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
